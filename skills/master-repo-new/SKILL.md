@@ -79,8 +79,9 @@ If `shortcut.command` is set, run it with `{name}` and `{path}` filled for the m
 ## 5. Verify
 
 - `git clone --recurse-submodules` the master into a temp dir: every component folder is
-  populated and `git -C <component> rev-parse --abbrev-ref HEAD` after
-  `git submodule update --remote` is the pinned branch. Delete the temp clone.
+  populated, and for each, `git -C <component> branch -r --contains HEAD` lists
+  `origin/<branch>` (HEAD is detached after a submodule update; that is normal). Delete the
+  temp clone.
 - `gh api repos/<owner>/<each>` returns the expected `visibility`.
 - `.gitmodules` has a `branch =` line for every entry.
 
