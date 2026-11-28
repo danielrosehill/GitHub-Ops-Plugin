@@ -1,2 +1,5 @@
 .DS_Store
 *.log
+
+# The global gitignore hides **/*private*/; this skill folder is public content.
+!skills/parallel-private/
