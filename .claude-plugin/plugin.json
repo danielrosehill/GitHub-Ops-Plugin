@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "github-ops",
+  "version": "1.0.0",
+  "description": "GitHub repository operations: master repos with component repos as submodules (new or consolidated), bulk repo and bulk git operations, and safe primitives for exists, list, visibility, create, delete, breakaway and private copies.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "email": "public@danielrosehill.com",
+    "url": "https://danielrosehill.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "github",
+    "git",
+    "submodules",
+    "master-repo",
+    "monorepo",
+    "bulk-operations",
+    "repo-management",
+    "gh-cli"
+  ],
+  "repository": "https://github.com/danielrosehill/GitHub-Ops-Plugin"
+}
