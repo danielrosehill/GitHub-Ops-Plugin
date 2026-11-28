@@ -45,6 +45,9 @@ do the task, then offer to save the answers with `configure`.
     "command": null,
     "op_ref": null
   },
+  "plugins_root": "~/code/plugins",
+  "plugin_repo_pattern": "{Name}-Plugin",
+  "workspace_visibility": "private",
   "plugin_root": "~/src/GitHub-Ops-Plugin",
   "notes": []
 }
@@ -69,6 +72,9 @@ do the task, then offer to save the answers with `configure`.
 | `admin_token.env` | Env var holding a token with `delete_repo` / admin scope | `GH_ADMIN_TOKEN` |
 | `admin_token.command` | Command that prints that token, e.g. a secrets-manager wrapper | none |
 | `admin_token.op_ref` | 1Password reference (`op://vault/item/field`), read with `op read` | none |
+| `plugins_root` | Where plugin repos are cloned (`plugin-workspace-pair`) | `repos_root` |
+| `plugin_repo_pattern` | Repo name for a plugin; `{Name}` is the subject | `{Name}-Plugin` |
+| `workspace_visibility` | Visibility of companion workspaces and template instances | `private` |
 | `plugin_root` | Path to a clone of this plugin, for runtimes that serve skills without `${CLAUDE_PLUGIN_ROOT}` (scripts are run from here) | `${CLAUDE_PLUGIN_ROOT}` |
 | `notes` | Free text the skills should honour: routes to the user's other tools, local exceptions | none |
 

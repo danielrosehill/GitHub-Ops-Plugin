@@ -19,6 +19,17 @@ Shape and rules: [`references/master-repo.md`](references/master-repo.md).
 | `master-repo-add-component` | Add one component, created new or adopted |
 | `master-repo-sync` | Daily routine: sync all submodules, commit inside a component, bump the pointer |
 
+## Plugins, workspaces and templates
+
+For agent plugins and the repos around them. Shapes and rules (visibility, cross-links, workspace
+pointer, marker file, `template.json` manifest): [`references/plugin-repo-patterns.md`](references/plugin-repo-patterns.md).
+
+| Skill | Use |
+|---|---|
+| `plugin-workspace-pair` | A plugin repo plus its companion workspace repo (state, inventory, log), cross-linked |
+| `template-repo-create` | A GitHub template repo with the file structure a plugin's skills expect, with a versioned manifest |
+| `template-repo-instantiate` | New repo from a template (placeholders, marker, status README), or upgrade an instance to a newer layout |
+
 ## Bulk operations
 
 | Skill | Use |
@@ -61,7 +72,7 @@ claude plugins install github-ops@danielrosehill
 
 ## History
 
-Released 2026-11-28. The primitives and the consolidation procedure were first written in
+v1.0 released 2026-11-28; v1.1 (same day) added the plugin, workspace and template skills. The primitives and the consolidation procedure were first written in
 the author's private repo-management plugin and are published here in generic form;
 `master-repo-new`, `master-repo-add-component`, `master-repo-sync` and `bulk-repo-ops` are new.
 
