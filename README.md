@@ -36,6 +36,8 @@ pointer, marker file, `template.json` manifest): [`references/plugin-repo-patter
 |---|---|
 | `bulk-repo-ops` | One GitHub-side change across many repos (topics, descriptions, visibility, archive, rename, default branch, settings, transfer): dry-run table, one confirmation, per-repo verification |
 | `bulk-git-ops` | Status scan, `pull --ff-only` and push across a folder of clones |
+| `bulk-apply-change` | The same file change across many repos via `multi-gitter`: script, one-repo test, dry run, direct push or PRs, API verification |
+| `install-cli-deps` | Install or update `multi-gitter` and `git-xargs` from checksummed release binaries (`scripts/install-cli-deps.sh`) |
 
 ## Primitives
 
@@ -72,7 +74,7 @@ claude plugins install github-ops@danielrosehill
 
 ## History
 
-v1.0 released 2026-11-28; v1.1 (same day) added the plugin, workspace and template skills. The primitives and the consolidation procedure were first written in
+v1.0 released 2026-11-28; v1.1 (same day) added the plugin, workspace and template skills; v1.2 (2026-11-29) added `bulk-apply-change` and `install-cli-deps`. The primitives and the consolidation procedure were first written in
 the author's private repo-management plugin and are published here in generic form;
 `master-repo-new`, `master-repo-add-component`, `master-repo-sync` and `bulk-repo-ops` are new.
 
