@@ -1,6 +1,6 @@
 ---
 name: bulk-repo-ops
-description: Apply one GitHub-side change to many repos: topics, descriptions, visibility, archive, rename, default branch, settings. Dry-run plan, one confirmation, verify each. Use on "archive all X", "tag these repos".
+description: Apply one GitHub-side change to many repos: topics, descriptions, visibility, archive, rename, default branch, settings. Dry-run plan, one confirmation, verify each. Use whenever a settings or metadata change touches more than a few repos: "archive all X", "tag these repos", "add a description/homepage to all my sites", "turn off wikis everywhere", "rename these repos".
 ---
 
 # Bulk GitHub repo operations

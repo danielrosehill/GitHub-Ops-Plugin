@@ -1,6 +1,6 @@
 ---
 name: bulk-git-ops
-description: Run git across many local clones at once: status scan (dirty, unpushed, stashes), bulk pull --ff-only, bulk push. Use on "pull all repos", "which repos are dirty", "any unpushed commits".
+description: Run git across many local clones at once: status scan (dirty, unpushed, stashes), bulk pull --ff-only, bulk push. Use on "pull all repos", "which repos are dirty", "any unpushed commits", "is everything pushed", "sync my clones".
 ---
 
 # Bulk git across local clones

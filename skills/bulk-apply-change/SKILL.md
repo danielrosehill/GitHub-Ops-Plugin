@@ -1,6 +1,6 @@
 ---
 name: bulk-apply-change
-description: Apply one file change to many GitHub repos with multi-gitter (script, dry run, push or PRs, verify). "change this in all my repos".
+description: Apply one file change to many GitHub repos with multi-gitter (script, dry run, push or PRs, verify). Use whenever the same edit is wanted in more than a few repos: "change this in all my repos", "update the footer/badge/workflow on every site", "add a LICENSE/CLAUDE.md to all of them", "bump X everywhere".
 ---
 
 # Apply one change across many repos

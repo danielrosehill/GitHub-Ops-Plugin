@@ -1,8 +1,8 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "github-ops",
-  "version": "1.2.0",
-  "description": "GitHub repository operations: master repos with component repos as submodules (new or consolidated), plugin + workspace and template repo patterns, bulk repo and bulk git operations, and safe primitives for exists, list, visibility, create, delete, breakaway and private copies.",
+  "version": "1.3.0",
+  "description": "GitHub repository operations: master repos with component repos as submodules (new or consolidated), plugin + workspace and template repo patterns, bulk repo, file, git, search, audit, CI, PR, secret and label operations, and safe primitives for exists, list, visibility, create, delete, breakaway and private copies.",
   "author": {
     "name": "Daniel Rosehill",
     "email": "public@danielrosehill.com",
